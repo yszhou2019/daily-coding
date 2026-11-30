@@ -9,27 +9,20 @@
  */
 class Solution {
 public:
+    TreeNode* res{nullptr};
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-        vector<TreeNode*> p1{}, p2{};
-        dfs(root, p, p1);
-        dfs(root, q, p2);
-
-        int i = p1.size() - 1, j = p2.size() - 1;
-        while (i >= 0 && j >= 0 && p1[i] == p2[j]) {
-            i--;
-            j--;
-        }
-        return p1[i + 1];
+        dfs(root, p, q);
+        return res;
     }
 
-    bool dfs(TreeNode* root, TreeNode* p, vector<TreeNode*>& path) {
+    int dfs(TreeNode* root, TreeNode* p, TreeNode* q) {
         if (root == nullptr)
-            return false;
-        if (root == p || dfs(root->left, p, path) ||
-            dfs(root->right, p, path)) {
-            path.push_back(root);
-            return true;
-        }
-        return false;
+            return 0;
+        int cnt = dfs(root->left, p, q) + dfs(root->right, p, q);
+        if (root == p || root == q)
+            cnt++;
+        if (cnt == 2 && res == nullptr)
+            res = root;
+        return cnt;
     }
 };
