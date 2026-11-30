@@ -15,6 +15,7 @@ public:
         return res;
     }
 
+    // return value: number of target nodes existing in root and its subtrees
     int dfs(TreeNode* root, TreeNode* p, TreeNode* q) {
         if (root == nullptr)
             return 0;
