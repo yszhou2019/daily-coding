@@ -376,6 +376,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/yszhou2019/daily-coding/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yszhou2019/daily-coding/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/yszhou2019/daily-coding/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/yszhou2019/daily-coding/tree/master/1525-number-of-good-ways-to-split-a-string) |
@@ -476,11 +477,13 @@
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -510,6 +513,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yszhou2019/daily-coding/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yszhou2019/daily-coding/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1157-online-majority-element-in-subarray](https://github.com/yszhou2019/leetcode/tree/master/1157-online-majority-element-in-subarray) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yszhou2019/daily-coding/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -548,6 +552,8 @@
 | [3187-peaks-in-array](https://github.com/yszhou2019/leetcode/tree/master/3187-peaks-in-array) |
 
 
+
+
 - 从root节点到任一目标节点的路径，可用DFS完成
 - DFS / BFS 时间复杂度 O(N)， N 为节点总数
 
@@ -570,13 +576,23 @@
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Lifting
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## 树形 DP
+|  |
+| ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 <!---LeetCode Topics End-->
