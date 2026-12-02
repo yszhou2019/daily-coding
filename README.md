@@ -58,6 +58,7 @@
 | [2256-minimum-average-difference](https://github.com/yszhou2019/daily-coding/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2488-count-subarrays-with-median-k](https://github.com/yszhou2019/daily-coding/tree/master/2488-count-subarrays-with-median-k) |
+| [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
 | [2569-handling-sum-queries-after-update](https://github.com/yszhou2019/leetcode/tree/master/2569-handling-sum-queries-after-update) |
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
@@ -480,6 +481,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -542,6 +544,7 @@
 | [2256-minimum-average-difference](https://github.com/yszhou2019/daily-coding/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2488-count-subarrays-with-median-k](https://github.com/yszhou2019/daily-coding/tree/master/2488-count-subarrays-with-median-k) |
+| [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
 | [2569-handling-sum-queries-after-update](https://github.com/yszhou2019/leetcode/tree/master/2569-handling-sum-queries-after-update) |
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
@@ -554,6 +557,8 @@
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/leetcode/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/leetcode/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3187-peaks-in-array](https://github.com/yszhou2019/leetcode/tree/master/3187-peaks-in-array) |
+
+
 
 
 
@@ -584,6 +589,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -591,6 +597,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
