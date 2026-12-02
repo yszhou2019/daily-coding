@@ -1,10 +1,3 @@
-## Common Compile Errors
-
-- integer overflow
-  - Line 26: Char 32: runtime error: signed integer overflow: 35009 * 99761764 cannot be represented in type 'int' (solution.cpp)
-  - error code: `sum * e % mod` 三个都是integer32
-  - solution: 用 int64 进行计算，最后要结果的时候再转化为 int32
-
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
@@ -559,24 +552,6 @@
 | [3187-peaks-in-array](https://github.com/yszhou2019/leetcode/tree/master/3187-peaks-in-array) |
 
 
-
-
-
-
-
-
-- 从root节点到任一目标节点的路径，可用DFS完成
-- DFS / BFS 时间复杂度 O(N)， N 为节点总数
-
-#
-## LCA
-|  |
-| ------- |
-- LCA，下个问题，如何若干目标节点的LCA？或者说，给定一个set，包含了若干节点，求这个set的LCA？
-- 思路是类似的，dfs的时候保存所有目标节点的路径；最后遍历这些路径，找到LCA即可
-- LCA，对于完全二叉树，有个性质，（如果节点按照层次遍历，编号，1,2,3,...)，那么任一一个节点，编号➗2，即可得到parent 节点的编号。
-  - 也就是对于完全二叉树而言，得到一个目标节点的路径，只需要O(logN)时间
-  - 而对于普通二叉树，需要O(N)来得到一个目标节点的路径
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
