@@ -1,6 +1,5 @@
 <!---LeetCode Topics Start-->
 # LeetCode Topics
-
 ## Array
 |  |
 | ------- |
@@ -65,7 +64,6 @@
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3187-peaks-in-array](https://github.com/yszhou2019/daily-coding/tree/master/3187-peaks-in-array) |
-
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -77,7 +75,6 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/yszhou2019/daily-coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3187-peaks-in-array](https://github.com/yszhou2019/daily-coding/tree/master/3187-peaks-in-array) |
-
 ## Binary Lifting
 |  |
 | ------- |
@@ -86,7 +83,6 @@
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
-
 ## Binary Search
 |  |
 | ------- |
@@ -114,12 +110,10 @@
 | [2286-booking-concert-tickets-in-groups](https://github.com/yszhou2019/daily-coding/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
-
 ## Binary Search Tree
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
-
 ## Binary Tree
 |  |
 | ------- |
@@ -188,7 +182,6 @@
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3187-peaks-in-array](https://github.com/yszhou2019/daily-coding/tree/master/3187-peaks-in-array) |
-
 ## Bit Manipulation
 |  |
 | ------- |
@@ -201,18 +194,15 @@
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
-
 ## Breadth-First Search
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
-
 ## Counting
 |  |
 | ------- |
 | [2025-maximum-number-of-ways-to-partition-an-array](https://github.com/yszhou2019/daily-coding/tree/master/2025-maximum-number-of-ways-to-partition-an-array) |
-
 ## Depth-First Search
 |  |
 | ------- |
@@ -220,7 +210,6 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
-
 ## Design
 |  |
 | ------- |
@@ -228,14 +217,12 @@
 | [0307-range-sum-query-mutable](https://github.com/yszhou2019/daily-coding/tree/master/0307-range-sum-query-mutable) |
 | [1157-online-majority-element-in-subarray](https://github.com/yszhou2019/daily-coding/tree/master/1157-online-majority-element-in-subarray) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/yszhou2019/daily-coding/tree/master/2286-booking-concert-tickets-in-groups) |
-
 ## Divide and Conquer
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/yszhou2019/daily-coding/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/yszhou2019/daily-coding/tree/master/0307-range-sum-query-mutable) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yszhou2019/daily-coding/tree/master/1649-create-sorted-array-through-instructions) |
-
 ## Dynamic Programming
 |  |
 | ------- |
@@ -246,12 +233,10 @@
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yszhou2019/daily-coding/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/yszhou2019/daily-coding/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
-
 ## Enumeration
 |  |
 | ------- |
 | [2025-maximum-number-of-ways-to-partition-an-array](https://github.com/yszhou2019/daily-coding/tree/master/2025-maximum-number-of-ways-to-partition-an-array) |
-
 ## Greedy
 |  |
 | ------- |
@@ -266,10 +251,10 @@
 | [1383-maximum-performance-of-a-team](https://github.com/yszhou2019/daily-coding/tree/master/1383-maximum-performance-of-a-team) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yszhou2019/daily-coding/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
-
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/yszhou2019/daily-coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0523-continuous-subarray-sum](https://github.com/yszhou2019/daily-coding/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yszhou2019/daily-coding/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/yszhou2019/daily-coding/tree/master/0560-subarray-sum-equals-k) |
@@ -290,7 +275,6 @@
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
-
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -304,13 +288,11 @@
 | [1834-single-threaded-cpu](https://github.com/yszhou2019/daily-coding/tree/master/1834-single-threaded-cpu) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
-
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/yszhou2019/daily-coding/tree/master/0278-first-bad-version) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/yszhou2019/daily-coding/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
-
 ## Math
 |  |
 | ------- |
@@ -321,25 +303,21 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yszhou2019/daily-coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/1588-sum-of-all-odd-length-subarrays) |
-
 ## Merge Sort
 |  |
 | ------- |
 | [1649-create-sorted-array-through-instructions](https://github.com/yszhou2019/daily-coding/tree/master/1649-create-sorted-array-through-instructions) |
-
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/yszhou2019/daily-coding/tree/master/0042-trapping-rain-water) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yszhou2019/daily-coding/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
-
 ## Ordered Set
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/yszhou2019/daily-coding/tree/master/0218-the-skyline-problem) |
 | [0699-falling-squares](https://github.com/yszhou2019/daily-coding/tree/master/0699-falling-squares) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yszhou2019/daily-coding/tree/master/1649-create-sorted-array-through-instructions) |
-
 ## Prefix Sum
 |  |
 | ------- |
@@ -370,7 +348,6 @@
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
-
 ## Segment Tree
 |  |
 | ------- |
@@ -386,23 +363,21 @@
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/yszhou2019/daily-coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 | [3187-peaks-in-array](https://github.com/yszhou2019/daily-coding/tree/master/3187-peaks-in-array) |
-
 ## Simulation
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/yszhou2019/daily-coding/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/yszhou2019/daily-coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
-
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/yszhou2019/daily-coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/yszhou2019/daily-coding/tree/master/0658-find-k-closest-elements) |
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yszhou2019/daily-coding/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
-
 ## Sorting
 |  |
 | ------- |
@@ -419,27 +394,24 @@
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
-
 ## Sparse Table
 |  |
 | ------- |
 | [1521-find-a-value-of-a-mysterious-function-closest-to-target](https://github.com/yszhou2019/daily-coding/tree/master/1521-find-a-value-of-a-mysterious-function-closest-to-target) |
-
 ## Sqrt Decomposition
 |  |
 | ------- |
 | [1157-online-majority-element-in-subarray](https://github.com/yszhou2019/daily-coding/tree/master/1157-online-majority-element-in-subarray) |
-
 ## Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/yszhou2019/daily-coding/tree/master/0042-trapping-rain-water) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yszhou2019/daily-coding/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/yszhou2019/daily-coding/tree/master/1653-minimum-deletions-to-make-string-balanced) |
-
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/yszhou2019/daily-coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/yszhou2019/daily-coding/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/yszhou2019/daily-coding/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1542-find-longest-awesome-substring](https://github.com/yszhou2019/daily-coding/tree/master/1542-find-longest-awesome-substring) |
@@ -447,13 +419,11 @@
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/yszhou2019/daily-coding/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1915-number-of-wonderful-substrings](https://github.com/yszhou2019/daily-coding/tree/master/1915-number-of-wonderful-substrings) |
-
 ## Sweep Line
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/yszhou2019/daily-coding/tree/master/0218-the-skyline-problem) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
-
 ## Tree
 |  |
 | ------- |
@@ -462,7 +432,6 @@
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
-
 ## Two Pointers
 |  |
 | ------- |
@@ -470,5 +439,4 @@
 | [0658-find-k-closest-elements](https://github.com/yszhou2019/daily-coding/tree/master/0658-find-k-closest-elements) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/yszhou2019/daily-coding/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
-
 <!---LeetCode Topics End-->
