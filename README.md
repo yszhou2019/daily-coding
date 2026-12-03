@@ -53,6 +53,7 @@
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2488-count-subarrays-with-median-k](https://github.com/yszhou2019/daily-coding/tree/master/2488-count-subarrays-with-median-k) |
 | [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
 | [2569-handling-sum-queries-after-update](https://github.com/yszhou2019/daily-coding/tree/master/2569-handling-sum-queries-after-update) |
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
@@ -274,6 +275,7 @@
 | [2025-maximum-number-of-ways-to-partition-an-array](https://github.com/yszhou2019/daily-coding/tree/master/2025-maximum-number-of-ways-to-partition-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2488-count-subarrays-with-median-k](https://github.com/yszhou2019/daily-coding/tree/master/2488-count-subarrays-with-median-k) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
@@ -381,6 +383,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yszhou2019/daily-coding/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yszhou2019/daily-coding/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
