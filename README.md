@@ -285,6 +285,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/yszhou2019/daily-coding/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/yszhou2019/daily-coding/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/yszhou2019/daily-coding/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/yszhou2019/daily-coding/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Heap (Priority Queue)
 |  |
@@ -396,6 +397,7 @@
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yszhou2019/daily-coding/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/yszhou2019/daily-coding/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/yszhou2019/daily-coding/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/yszhou2019/daily-coding/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/yszhou2019/daily-coding/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Sorting
 |  |
@@ -442,6 +444,7 @@
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yszhou2019/daily-coding/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/yszhou2019/daily-coding/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
 | [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/yszhou2019/daily-coding/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
+| [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/yszhou2019/daily-coding/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/yszhou2019/daily-coding/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Sweep Line
 |  |
