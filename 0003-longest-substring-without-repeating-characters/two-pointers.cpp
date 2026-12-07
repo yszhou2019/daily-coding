@@ -2,13 +2,16 @@ class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
         int n = s.size();
-        unordered_map<char, int> hash{};
-        int res{}, i{-1};
-        for (int j = 0; j < n; j++) {
-            if (auto it = hash.find(s[j]); it != hash.end())
-                i = max(i, it->second);
-            hash[s[j]] = j;
-            res = max(res, j - i);
+        unordered_map<char, int> count{};
+        int res{}, i{}, j{};
+        while (j < n) {
+            count[s[j]]++;
+            while (count[s[j]] > 1) {
+                count[s[i]]--;
+                i++;
+            }
+            res = max(res, j - i + 1);
+            j++;
         }
         return res;
     }
