@@ -16,12 +16,7 @@ public:
                 count[s[i]]--;
                 i++;
             }
-            bool holds{true};
-            for (auto c : {'a', 'b', 'c'})
-                if (count[c] > tot[c] - k)
-                    holds = false;
-            if (holds)
-                res = max(res, j - i + 1);
+            res = max(res, j - i + 1);
             j++;
         }
         return n - res;
