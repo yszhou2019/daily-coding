@@ -52,6 +52,7 @@
 | [2187-minimum-time-to-complete-trips](https://github.com/yszhou2019/daily-coding/tree/master/2187-minimum-time-to-complete-trips) |
 | [2256-minimum-average-difference](https://github.com/yszhou2019/daily-coding/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2488-count-subarrays-with-median-k](https://github.com/yszhou2019/daily-coding/tree/master/2488-count-subarrays-with-median-k) |
 | [2509-cycle-length-queries-in-a-tree](https://github.com/yszhou2019/daily-coding/tree/master/2509-cycle-length-queries-in-a-tree) |
@@ -115,6 +116,7 @@
 | [2187-minimum-time-to-complete-trips](https://github.com/yszhou2019/daily-coding/tree/master/2187-minimum-time-to-complete-trips) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/yszhou2019/daily-coding/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 ## Binary Search Tree
@@ -198,6 +200,7 @@
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/yszhou2019/daily-coding/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1542-find-longest-awesome-substring](https://github.com/yszhou2019/daily-coding/tree/master/1542-find-longest-awesome-substring) |
 | [1915-number-of-wonderful-substrings](https://github.com/yszhou2019/daily-coding/tree/master/1915-number-of-wonderful-substrings) |
+| [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
@@ -401,6 +404,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yszhou2019/daily-coding/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/yszhou2019/daily-coding/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/yszhou2019/daily-coding/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
