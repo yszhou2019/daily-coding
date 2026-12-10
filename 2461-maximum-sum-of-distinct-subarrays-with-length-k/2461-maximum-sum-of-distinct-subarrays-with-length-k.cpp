@@ -4,22 +4,19 @@ public:
         int n = nums.size();
         unordered_map<int, int> count{};
 
-        int kind{};
         long long res{}, sum{};
-        for (int i = 0; i < n; i++) {
-            sum += nums[i];
-            count[nums[i]]++;
-            if (count[nums[i]] == 1)
-                kind++;
-
-            if (i >= k - 1) {
-                if (kind == k)
-                    res = max(res, sum);
-                sum -= nums[i - k + 1];
-                count[nums[i - k + 1]]--;
-                if (count[nums[i - k + 1]] == 0)
-                    kind--;
+        int i{}, j{};
+        while (j < n) {
+            sum += nums[j];
+            count[nums[j]]++;
+            while (count[nums[j]] > 1 || j - i + 1 > k) {
+                count[nums[i]]--;
+                sum -= nums[i];
+                i++;
             }
+            if (j - i + 1 == k)
+                res = max(res, sum);
+            j++;
         }
         return res;
     }
