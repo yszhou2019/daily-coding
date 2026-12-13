@@ -62,6 +62,7 @@
 | [2569-handling-sum-queries-after-update](https://github.com/yszhou2019/daily-coding/tree/master/2569-handling-sum-queries-after-update) |
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
+| [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -119,6 +120,7 @@
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2354-number-of-excellent-pairs](https://github.com/yszhou2019/daily-coding/tree/master/2354-number-of-excellent-pairs) |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
+| [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 ## Binary Search Tree
@@ -294,6 +296,7 @@
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/yszhou2019/daily-coding/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
+| [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -412,6 +415,7 @@
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yszhou2019/daily-coding/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/yszhou2019/daily-coding/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
+| [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
