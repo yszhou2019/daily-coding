@@ -1,14 +1,12 @@
 class Solution {
 public:
     long long countExcellentPairs(vector<int>& nums, int k) {
-        // dedup
-        sort(nums.begin(), nums.end());
-        nums.erase(unique(nums.begin(), nums.end()), nums.end());
-        int n = nums.size();
-        vector<int> count(n, 0);
-        transform(nums.begin(), nums.end(), count.begin(),
-                  [](int a) { return __builtin_popcount(a); });
+        unordered_set<int> uniqueNum(nums.begin(), nums.end());
+        vector<int> count{};
+        for (auto e : uniqueNum)
+            count.push_back(__builtin_popcount(e));
         sort(count.begin(), count.end());
+        int n = count.size();
 
         long long res{};
         for (int i = 0, j = n - 1; j >= 0; j--) {
