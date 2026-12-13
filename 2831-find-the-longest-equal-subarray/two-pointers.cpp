@@ -7,12 +7,6 @@ public:
 
         int res{};
         for (auto& [val, pos] : dict) {
-            cout << val << " : ";
-            for (auto e : pos)
-                cout << e << ' ';
-            cout << endl;
-        }
-        for (auto& [val, pos] : dict) {
             int cost{}, prev{pos[0] - 1};
             for (int i = 0, j = 0; j < pos.size(); j++) {
                 cost += pos[j] - prev - 1;
