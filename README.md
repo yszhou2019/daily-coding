@@ -304,6 +304,7 @@
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2953-count-complete-substrings](https://github.com/yszhou2019/daily-coding/tree/master/2953-count-complete-substrings) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yszhou2019/daily-coding/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/yszhou2019/daily-coding/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
@@ -423,6 +424,7 @@
 | [2537-count-the-number-of-good-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
+| [2953-count-complete-substrings](https://github.com/yszhou2019/daily-coding/tree/master/2953-count-complete-substrings) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yszhou2019/daily-coding/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/yszhou2019/daily-coding/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
@@ -477,6 +479,7 @@
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/yszhou2019/daily-coding/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1915-number-of-wonderful-substrings](https://github.com/yszhou2019/daily-coding/tree/master/1915-number-of-wonderful-substrings) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/yszhou2019/daily-coding/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [2953-count-complete-substrings](https://github.com/yszhou2019/daily-coding/tree/master/2953-count-complete-substrings) |
 | [3234-count-the-number-of-substrings-with-dominant-ones](https://github.com/yszhou2019/daily-coding/tree/master/3234-count-the-number-of-substrings-with-dominant-ones) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yszhou2019/daily-coding/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/yszhou2019/daily-coding/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
