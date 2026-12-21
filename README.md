@@ -69,6 +69,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/yszhou2019/daily-coding/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yszhou2019/daily-coding/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/yszhou2019/daily-coding/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/yszhou2019/daily-coding/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/yszhou2019/daily-coding/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
@@ -124,6 +125,7 @@
 | [2354-number-of-excellent-pairs](https://github.com/yszhou2019/daily-coding/tree/master/2354-number-of-excellent-pairs) |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/yszhou2019/daily-coding/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3171-find-subarray-with-bitwise-or-closest-to-k](https://github.com/yszhou2019/daily-coding/tree/master/3171-find-subarray-with-bitwise-or-closest-to-k) |
 ## Binary Search Tree
@@ -386,6 +388,7 @@
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 ## Segment Tree
 |  |
 | ------- |
@@ -427,6 +430,7 @@
 | [2953-count-complete-substrings](https://github.com/yszhou2019/daily-coding/tree/master/2953-count-complete-substrings) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yszhou2019/daily-coding/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/yszhou2019/daily-coding/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/yszhou2019/daily-coding/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/yszhou2019/daily-coding/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/yszhou2019/daily-coding/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
@@ -452,6 +456,7 @@
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 ## Sparse Table
 |  |
 | ------- |
