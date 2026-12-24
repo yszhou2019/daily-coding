@@ -221,6 +221,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
@@ -234,6 +235,7 @@
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/yszhou2019/daily-coding/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
@@ -528,9 +530,11 @@
 ## Union Find
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
