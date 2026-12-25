@@ -6,6 +6,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yszhou2019/daily-coding/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/yszhou2019/daily-coding/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/yszhou2019/daily-coding/tree/master/0042-trapping-rain-water) |
+| [0128-longest-consecutive-sequence](https://github.com/yszhou2019/daily-coding/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/yszhou2019/daily-coding/tree/master/0135-candy) |
 | [0218-the-skyline-problem](https://github.com/yszhou2019/daily-coding/tree/master/0218-the-skyline-problem) |
 | [0238-product-of-array-except-self](https://github.com/yszhou2019/daily-coding/tree/master/0238-product-of-array-except-self) |
@@ -300,6 +301,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yszhou2019/daily-coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/yszhou2019/daily-coding/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/yszhou2019/daily-coding/tree/master/0128-longest-consecutive-sequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/yszhou2019/daily-coding/tree/master/0424-longest-repeating-character-replacement) |
 | [0523-continuous-subarray-sum](https://github.com/yszhou2019/daily-coding/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yszhou2019/daily-coding/tree/master/0525-contiguous-array) |
@@ -552,6 +554,7 @@
 ## Union Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/yszhou2019/daily-coding/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/yszhou2019/daily-coding/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
