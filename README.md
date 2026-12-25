@@ -21,6 +21,7 @@
 | [0658-find-k-closest-elements](https://github.com/yszhou2019/daily-coding/tree/master/0658-find-k-closest-elements) |
 | [0699-falling-squares](https://github.com/yszhou2019/daily-coding/tree/master/0699-falling-squares) |
 | [0704-binary-search](https://github.com/yszhou2019/daily-coding/tree/master/0704-binary-search) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0724-find-pivot-index](https://github.com/yszhou2019/daily-coding/tree/master/0724-find-pivot-index) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/yszhou2019/daily-coding/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0875-koko-eating-bananas](https://github.com/yszhou2019/daily-coding/tree/master/0875-koko-eating-bananas) |
@@ -225,6 +226,7 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/yszhou2019/daily-coding/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -241,6 +243,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yszhou2019/daily-coding/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/yszhou2019/daily-coding/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -297,6 +300,7 @@
 | [0523-continuous-subarray-sum](https://github.com/yszhou2019/daily-coding/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yszhou2019/daily-coding/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/yszhou2019/daily-coding/tree/master/0560-subarray-sum-equals-k) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/yszhou2019/daily-coding/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
@@ -467,6 +471,7 @@
 | [0502-ipo](https://github.com/yszhou2019/daily-coding/tree/master/0502-ipo) |
 | [0630-course-schedule-iii](https://github.com/yszhou2019/daily-coding/tree/master/0630-course-schedule-iii) |
 | [0658-find-k-closest-elements](https://github.com/yszhou2019/daily-coding/tree/master/0658-find-k-closest-elements) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/yszhou2019/daily-coding/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yszhou2019/daily-coding/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1383-maximum-performance-of-a-team](https://github.com/yszhou2019/daily-coding/tree/master/1383-maximum-performance-of-a-team) |
@@ -497,6 +502,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/yszhou2019/daily-coding/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/yszhou2019/daily-coding/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/yszhou2019/daily-coding/tree/master/0424-longest-repeating-character-replacement) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/yszhou2019/daily-coding/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/yszhou2019/daily-coding/tree/master/1525-number-of-good-ways-to-split-a-string) |
@@ -540,6 +546,7 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/yszhou2019/daily-coding/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/yszhou2019/daily-coding/tree/master/0684-redundant-connection) |
+| [0721-accounts-merge](https://github.com/yszhou2019/daily-coding/tree/master/0721-accounts-merge) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
