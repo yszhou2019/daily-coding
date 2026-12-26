@@ -1,6 +1,9 @@
 class UnionFindSet {
 public:
     void init(string& s) {
+        if (parent_.count(s))
+            return;
+        count_++;
         parent_[s] = s;
         componentSize_[s] = 1;
     }
@@ -13,20 +16,24 @@ public:
             swap(v, w);
         parent_[w] = v;
         componentSize_[v] += componentSize_[w];
+        count_--;
     }
     string find(string v) {
         if (parent_[v] != v)
             parent_[v] = find(parent_[v]);
         return parent_[v];
     }
-    bool isConnected(string v, string w) { return find(v) == find(w); }
-    int componentCount() const { return componentSize_.size(); }
+    bool isConnected(const string& v, const string& w) {
+        return find(v) == find(w);
+    }
+    int componentCount() const { return count_; }
     int componentSize(string v) {
         string root = find(v);
         return componentSize_[root];
     }
 
 private:
+    int count_;
     unordered_map<string, string> parent_;
     unordered_map<string, int> componentSize_;
 };
@@ -52,9 +59,6 @@ public:
                 if (strs[i] == strs[j] || diff(strs[i], strs[j]) == 2)
                     ufs.connect(strs[i], strs[j]);
 
-        unordered_set<string> root{};
-        for (auto& s : strs)
-            root.insert(ufs.find(s));
-        return root.size();
+        return ufs.componentCount();
     }
 };
