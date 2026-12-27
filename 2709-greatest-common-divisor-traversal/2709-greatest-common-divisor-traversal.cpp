@@ -67,7 +67,7 @@ public:
         for (auto num : nums) {
             int x = num;
             for (auto p : primes) {
-                if (p * p > x)
+                if (p > x)
                     break;
                 if (x % p == 0) {
                     ufs.connect(num, p);
