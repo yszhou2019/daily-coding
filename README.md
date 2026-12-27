@@ -617,4 +617,20 @@
 |  |
 | ------- |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## Union-Find
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## Prime Factorization
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 <!---LeetCode Topics End-->
