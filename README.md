@@ -236,6 +236,7 @@
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Counting
 |  |
 | ------- |
@@ -256,6 +257,7 @@
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Design
 |  |
 | ------- |
@@ -569,6 +571,7 @@
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Graph
 |  |
 | ------- |
@@ -578,6 +581,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yszhou2019/daily-coding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## 二分图
 |  |
 | ------- |
