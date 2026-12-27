@@ -71,6 +71,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 | [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
@@ -380,6 +381,7 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yszhou2019/daily-coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Merge Sort
 |  |
 | ------- |
@@ -579,6 +581,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/yszhou2019/daily-coding/tree/master/2685-count-the-number-of-complete-components) |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Graph
 |  |
 | ------- |
@@ -598,4 +601,20 @@
 |  |
 | ------- |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+## 最大公约数
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## Number Theory
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## 质因数分解
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
+## 欧几里得算法
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 <!---LeetCode Topics End-->
