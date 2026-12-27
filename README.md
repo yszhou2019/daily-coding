@@ -55,6 +55,7 @@
 | [1834-single-threaded-cpu](https://github.com/yszhou2019/daily-coding/tree/master/1834-single-threaded-cpu) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/yszhou2019/daily-coding/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2025-maximum-number-of-ways-to-partition-an-array](https://github.com/yszhou2019/daily-coding/tree/master/2025-maximum-number-of-ways-to-partition-an-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/yszhou2019/daily-coding/tree/master/2187-minimum-time-to-complete-trips) |
 | [2256-minimum-average-difference](https://github.com/yszhou2019/daily-coding/tree/master/2256-minimum-average-difference) |
@@ -381,6 +382,7 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yszhou2019/daily-coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Merge Sort
 |  |
@@ -501,6 +503,7 @@
 | [1834-single-threaded-cpu](https://github.com/yszhou2019/daily-coding/tree/master/1834-single-threaded-cpu) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/yszhou2019/daily-coding/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/yszhou2019/daily-coding/tree/master/1851-minimum-interval-to-include-each-query) |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/yszhou2019/daily-coding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2542-maximum-subsequence-score](https://github.com/yszhou2019/daily-coding/tree/master/2542-maximum-subsequence-score) |
 | [2968-apply-operations-to-maximize-frequency-score](https://github.com/yszhou2019/daily-coding/tree/master/2968-apply-operations-to-maximize-frequency-score) |
@@ -578,6 +581,7 @@
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/yszhou2019/daily-coding/tree/master/2685-count-the-number-of-complete-components) |
@@ -604,18 +608,22 @@
 ## 最大公约数
 |  |
 | ------- |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Number Theory
 |  |
 | ------- |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## 质因数分解
 |  |
 | ------- |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## 欧几里得算法
 |  |
 | ------- |
+| [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Union-Find
 |  |
