@@ -61,7 +61,7 @@ public:
             return false;
 
         const int N = 1e5;
-        auto primes = Eratosthenes(N);
+        auto primes = Eratosthenes(sqrt(N));
 
         UnionFindSet ufs(N + 1);
         for (auto num : nums) {
