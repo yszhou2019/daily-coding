@@ -70,6 +70,7 @@
 | [2569-handling-sum-queries-after-update](https://github.com/yszhou2019/daily-coding/tree/master/2569-handling-sum-queries-after-update) |
 | [2574-left-and-right-sum-differences](https://github.com/yszhou2019/daily-coding/tree/master/2574-left-and-right-sum-differences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2588-count-the-number-of-beautiful-subarrays) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2831-find-the-longest-equal-subarray](https://github.com/yszhou2019/daily-coding/tree/master/2831-find-the-longest-equal-subarray) |
 | [2845-count-of-interesting-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/2845-count-of-interesting-subarrays) |
 | [2875-minimum-size-subarray-in-infinite-array](https://github.com/yszhou2019/daily-coding/tree/master/2875-minimum-size-subarray-in-infinite-array) |
@@ -237,6 +238,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Counting
 |  |
 | ------- |
@@ -258,6 +260,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Design
 |  |
 | ------- |
@@ -572,6 +575,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Graph
 |  |
 | ------- |
@@ -586,4 +590,8 @@
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yszhou2019/daily-coding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Matrix
+|  |
+| ------- |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/yszhou2019/daily-coding/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 <!---LeetCode Topics End-->
