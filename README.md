@@ -29,6 +29,7 @@
 | [0875-koko-eating-bananas](https://github.com/yszhou2019/daily-coding/tree/master/0875-koko-eating-bananas) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yszhou2019/daily-coding/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [0992-subarrays-with-k-different-integers](https://github.com/yszhou2019/daily-coding/tree/master/0992-subarrays-with-k-different-integers) |
@@ -325,6 +326,7 @@
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [0930-binary-subarrays-with-sum](https://github.com/yszhou2019/daily-coding/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yszhou2019/daily-coding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yszhou2019/daily-coding/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/yszhou2019/daily-coding/tree/master/0992-subarrays-with-k-different-integers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/yszhou2019/daily-coding/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -379,6 +381,7 @@
 | [0069-sqrtx](https://github.com/yszhou2019/daily-coding/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/yszhou2019/daily-coding/tree/master/0367-valid-perfect-square) |
 | [0523-continuous-subarray-sum](https://github.com/yszhou2019/daily-coding/tree/master/0523-continuous-subarray-sum) |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/yszhou2019/daily-coding/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yszhou2019/daily-coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -580,6 +583,7 @@
 | [0839-similar-string-groups](https://github.com/yszhou2019/daily-coding/tree/master/0839-similar-string-groups) |
 | [0924-minimize-malware-spread](https://github.com/yszhou2019/daily-coding/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yszhou2019/daily-coding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
 | [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
@@ -616,12 +620,14 @@
 ## Number Theory
 |  |
 | ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
 | [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## 质因数分解
 |  |
 | ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/yszhou2019/daily-coding/tree/master/0952-largest-component-size-by-common-factor) |
 | [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## 欧几里得算法
