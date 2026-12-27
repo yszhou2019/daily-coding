@@ -48,6 +48,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/yszhou2019/daily-coding/tree/master/1552-magnetic-force-between-two-balls) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/yszhou2019/daily-coding/tree/master/1590-make-sum-divisible-by-p) |
+| [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
 | [1649-create-sorted-array-through-instructions](https://github.com/yszhou2019/daily-coding/tree/master/1649-create-sorted-array-through-instructions) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yszhou2019/daily-coding/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1664-ways-to-make-a-fair-array](https://github.com/yszhou2019/daily-coding/tree/master/1664-ways-to-make-a-fair-array) |
@@ -382,6 +383,7 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/yszhou2019/daily-coding/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yszhou2019/daily-coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/yszhou2019/daily-coding/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
 | [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## Merge Sort
@@ -580,6 +582,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yszhou2019/daily-coding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/yszhou2019/daily-coding/tree/master/0990-satisfiability-of-equality-equations) |
 | [1202-smallest-string-with-swaps](https://github.com/yszhou2019/daily-coding/tree/master/1202-smallest-string-with-swaps) |
+| [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yszhou2019/daily-coding/tree/master/1971-find-if-path-exists-in-graph) |
 | [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/yszhou2019/daily-coding/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -613,6 +616,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1627-graph-connectivity-with-threshold](https://github.com/yszhou2019/daily-coding/tree/master/1627-graph-connectivity-with-threshold) |
 | [1998-gcd-sort-of-an-array](https://github.com/yszhou2019/daily-coding/tree/master/1998-gcd-sort-of-an-array) |
 | [2709-greatest-common-divisor-traversal](https://github.com/yszhou2019/daily-coding/tree/master/2709-greatest-common-divisor-traversal) |
 ## 质因数分解
