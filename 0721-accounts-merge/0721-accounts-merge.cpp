@@ -24,21 +24,21 @@ public:
     };
     vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {
         UnionFindSet ufs{};
-        unordered_map<string, string> email2name{};
         for (int i = 0; i < accounts.size(); i++)
-            for (int j = 1; j < accounts[i].size(); j++) {
+            for (int j = 1; j < accounts[i].size(); j++)
                 ufs.init(accounts[i][j]);
-                email2name[accounts[i][j]] = accounts[i][0];
-            }
 
         for (int i = 0; i < accounts.size(); i++)
             for (int j = 2; j < accounts[i].size(); j++)
                 ufs.connect(accounts[i][1], accounts[i][j]);
 
         unordered_map<string, set<string>> group{};
-        for (int i = 0; i < accounts.size(); i++)
+        unordered_map<string, string> email2name{};
+        for (int i = 0; i < accounts.size(); i++) {
+            email2name[ufs.find(accounts[i][1])] = accounts[i][0];
             for (int j = 1; j < accounts[i].size(); j++)
                 group[ufs.find(accounts[i][j])].insert(accounts[i][j]);
+        }
 
         vector<vector<string>> res{};
         for (auto& [root, emails] : group) {
